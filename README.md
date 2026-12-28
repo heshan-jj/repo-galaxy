@@ -3,6 +3,7 @@
 </p>
 
 <p align="center">
+  <a href="https://repogalaxy.vercel.app/"><img alt="Live Demo" src="https://img.shields.io/badge/Live%20Demo-repogalaxy.vercel.app-0e1015?style=flat-square&logo=vercel&logoColor=white&labelColor=0e1015&color=5e9ef7" /></a>
   <img alt="React 18" src="https://img.shields.io/badge/React-18-161922?style=flat-square&logo=react&logoColor=61DAFB&labelColor=0e1015" />
   <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-Strict-161922?style=flat-square&logo=typescript&logoColor=3178C6&labelColor=0e1015" />
   <img alt="Vite" src="https://img.shields.io/badge/Vite-6-161922?style=flat-square&logo=vite&logoColor=646CFF&labelColor=0e1015" />
@@ -10,7 +11,7 @@
   <img alt="Zero Backend" src="https://img.shields.io/badge/Backend-None%20(100%25%20Client)-161922?style=flat-square&labelColor=0e1015" />
 </p>
 
-**Repo Galaxy** is an interactive, zero-backend codebase architecture and blast-radius visualizer built with React, TypeScript, Vite, and a 60fps Canvas force-directed renderer. Drop any local folder or paste a public GitHub URL to map dependencies, spot circular chains and god files, trace exact change impact, inspect source imports, and export editorial share cards.
+**Repo Galaxy** ([repogalaxy.vercel.app](https://repogalaxy.vercel.app/)) is an interactive, zero-backend codebase architecture and blast-radius visualizer built with React, TypeScript, Vite, and a 60fps Canvas force-directed renderer. Drop any local folder or paste a public GitHub URL to map dependencies, spot circular chains and god files, trace exact change impact, inspect source imports, and export editorial share cards.
 
 <p align="center">
   <img src="./docs/galaxy-overview.png" alt="Repo Galaxy overview showing cluster nebulae, Tech Stack breakdown, and floating controls" width="100%" />
